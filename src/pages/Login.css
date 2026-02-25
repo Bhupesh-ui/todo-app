@@ -1,0 +1,25 @@
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+}
+
+.login-card {
+  width: 380px;
+  border-radius: 12px;
+  border: none;
+}
+
+.login-card h4 {
+  font-weight: 600;
+}
+
+.login-card .form-control {
+  border-radius: 6px;
+  padding: 10px;
+}
+
+.login-card .btn {
+  border-radius: 6px;
+  padding: 10px;
+  font-weight: 500;
+}

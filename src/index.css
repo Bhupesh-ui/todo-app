@@ -1,0 +1,152 @@
+/* =========================
+   Sidebar
+   ========================= */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #f8f9fa;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.sidebar h4 {
+  margin-bottom: 20px;
+}
+
+.sidebar .nav-link {
+  color: #495057;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.sidebar .nav-link:hover {
+  background-color: #e9ecef;
+  border-radius: 5px;
+}
+
+/* =========================
+   Main content
+   ========================= */
+.main-content {
+  margin-left: 220px; /* match sidebar width */
+  padding: 20px;
+  min-height: 100vh;
+  background-color: #f1f3f6;
+}
+
+/* =========================
+   Navbar
+   ========================= */
+.navbar {
+  margin-left: 220px; /* match sidebar width */
+  background-color: #fff !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================
+   Cards & Todo List
+   ========================= */
+.card {
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.card-header {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.list-group-item {
+  border-radius: 5px;
+}
+
+.list-group-item-success {
+  background-color: #d4edda !important;
+}
+
+.input-group input.form-control {
+  border-radius: 5px;
+}
+
+.input-group .btn {
+  border-radius: 5px;
+}
+
+/* =========================
+   Buttons
+   ========================= */
+.btn {
+  font-weight: 500;
+}
+
+/* =========================
+   Progress Bar
+   ========================= */
+.progress {
+  border-radius: 5px;
+  overflow: hidden;
+  height: 6px;
+}
+
+.progress-bar {
+  background-color: #007bff;
+}
+
+/* =========================
+   Dark Mode
+   ========================= */
+body.dark {
+  background-color: #1e1e2f;
+  color: #f8f9fa;
+}
+
+body.dark .main-content {
+  background-color: #2c2c3e;
+}
+
+body.dark .card {
+  background-color: #3a3a50;
+  color: #f8f9fa;
+}
+
+body.dark .list-group-item {
+  background-color: #3a3a50;
+  color: #f8f9fa;
+}
+
+body.dark .list-group-item-success {
+  background-color: #2e7d32 !important;
+}
+
+body.dark .form-control {
+  background-color: #4a4a66;
+  color: #f8f9fa;
+  border: 1px solid #555;
+}
+
+body.dark .btn {
+  color: #f8f9fa;
+}
+
+/* =========================
+   Responsive Adjustments
+   ========================= */
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+  }
+
+  .navbar {
+    margin-left: 0;
+  }
+
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+}
